@@ -150,7 +150,7 @@
     .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
     .logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
     .logo-mark { height: 34px; width: auto; flex: 0 0 auto; display: block; }
-    .logo-text b { color: var(--accent); font-weight: 800; }
+    .logo-text { height: 20px; width: auto; flex: 0 0 auto; }
     .logo-light { display: none; }
     :root[data-theme="light"] .logo-light { display: block; }
     :root[data-theme="light"] .logo-dark { display: none; }
@@ -475,6 +475,7 @@
       .nav { height: 60px; gap: 12px; }
       .logo { gap: 8px; font-size: 18px; white-space: nowrap; }
       .logo-mark { height: 28px; }
+      .logo-text { height: 16px; }
       .nav-links { gap: 8px; flex: 0 0 auto; }
       .theme-toggle { width: 36px; height: 36px; font-size: 16px; }
       .lang-toggle { height: 36px; }
@@ -485,7 +486,7 @@
     }
     @media (max-width: 359px) {
       .wrap { padding: 0 16px; }
-      .logo-text { display: none; }
+      .logo .logo-text { display: none !important; }
       .cot-format, .cot-facts { grid-template-columns: 1fr; }
       .cot-facts div, .cot-facts div:nth-child(3) { border-left: none; }
       .cot-facts div + div { border-top: 1px solid var(--cot-line); }
@@ -510,7 +511,8 @@
       <a href="#top" class="logo" data-aria-en="Studio78 home" data-aria-ko="스튜디오78 홈" aria-label="Studio78 home">
         <img class="logo-mark logo-light" src="assets/logo-mark-light.png" alt="Studio78 logo" height="34" />
         <img class="logo-mark logo-dark" src="assets/logo-mark-dark.png" alt="" aria-hidden="true" height="34" />
-        <span class="logo-text"><span lang="en">Studio<b>78</b></span><span lang="ko">스튜디오<b>78</b></span></span>
+        <img class="logo-text logo-light" src="assets/wordmark-light.svg" alt="" aria-hidden="true" width="112" height="20" />
+        <img class="logo-text logo-dark" src="assets/wordmark-dark.svg" alt="" aria-hidden="true" width="112" height="20" />
       </a>
       <nav class="nav-links" data-aria-en="Main menu" data-aria-ko="주요 메뉴" aria-label="Main menu">
         <a href="#trailer"><span lang="en">Taste</span><span lang="ko">미식실록</span></a>
