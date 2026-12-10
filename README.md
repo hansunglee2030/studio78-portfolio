@@ -5,7 +5,7 @@
 - **하는 일**: 예능 프로그램 제작, AI 영상 제작, AI 영상 제작 플랫폼
 - **주요 고객**: 방송국, 넷플릭스
 - **대표 선정작**: 미식실록 (The Gourmet Chronicles: Rewriting Flavor) — KCA 2026 해외진출형 방송콘텐츠 기획개발 지원사업 선정
-- **연락처**: hansungyi@naver.com · Instagram [@hansunglee2025](https://instagram.com/hansunglee2025)
+- **연락처**: hansungyi@naver.com · +82 10 6348 6106
 
 ## 구성
 
