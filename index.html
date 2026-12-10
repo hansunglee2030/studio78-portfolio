@@ -38,10 +38,10 @@
     "description": "예능 프로그램 제작과 AI 영상 제작, AI 영상 제작 플랫폼 기획.",
     "url": "https://studio78-portfolio.vercel.app/",
     "email": "hansungyi@naver.com",
+    "telephone": "+82-10-6348-6106",
     "areaServed": "KR",
     "founder": { "@type": "Person", "name": "이한성", "jobTitle": "대표" },
     "sameAs": [
-      "https://instagram.com/hansunglee2025",
       "https://github.com/hansunglee2030/studio78-portfolio"
     ],
     "knowsAbout": ["예능 프로그램 제작", "AI 영상 제작", "AI 영상 제작 플랫폼", "AI 음식 복원 콘텐츠"],
@@ -157,6 +157,8 @@
     .nav-links { display: flex; gap: 24px; align-items: center; }
     .nav-links a { color: var(--muted); font-weight: 500; font-size: 15px; transition: color .18s; }
     .nav-links a:hover { color: var(--ink); }
+    .nav-cta { white-space: nowrap; }
+    @media (max-width: 1100px) { .nav-links { gap: 16px; } .nav-links a { font-size: 14px; } }
     .nav-cta {
       background: var(--accent); color: var(--on-accent) !important; padding: 10px 20px;
       border-radius: 999px; font-weight: 600; transition: background .18s, transform .18s;
@@ -385,6 +387,25 @@
     .exile .cot-facts small { color: var(--cot-teal); }
     @media (min-width: 861px) { .exile .cot-format { grid-template-columns: repeat(5, 1fr); } }
 
+    /* ===== 무당학원 (AI 드라마, 달빛·무복 톤) ===== */
+    section.cot.drama {
+      --cot-bg: #0c0a12; --cot-card: #17131f; --cot-line: #2c2538; --cot-ink: #f1edf5;
+      --cot-muted: #b3aabd; --cot-gold: #c9a6ff; --cot-teal: #c9a6ff; --cot-red: #d2443c;
+      background:
+        radial-gradient(900px 520px at 85% 0%, rgba(201,166,255,.20), transparent 70%),
+        radial-gradient(800px 520px at 8% 85%, rgba(210,68,60,.16), transparent 70%),
+        var(--cot-bg);
+    }
+    .drama .cot-title { font-family: var(--serif); letter-spacing: -0.02em; }
+    .drama .cot-title small {
+      display: block; margin-top: 10px; font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(20px, 2.6vw, 28px); font-weight: 500; font-style: italic; color: var(--cot-gold); letter-spacing: 0;
+    }
+    .drama .cot-badges span:nth-child(4n+3), .drama .cot-badges span:nth-child(4n+4) { border-left-color: var(--cot-red); }
+    .drama .cot-player { grid-template-columns: 1fr; max-width: 1040px; margin: 0 auto; }
+    .drama .cot-video { border-color: #3a2f4a; }
+    .drama-more { margin-top: 28px; text-align: center; }
+
     /* ===== Work ===== */
     .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .work {
@@ -494,6 +515,7 @@
       <nav class="nav-links" data-aria-en="Main menu" data-aria-ko="주요 메뉴" aria-label="Main menu">
         <a href="#trailer"><span lang="en">Taste</span><span lang="ko">미식실록</span></a>
         <a href="#exile"><span lang="en">Exile</span><span lang="ko">유배일지</span></a>
+        <a href="#drama"><span lang="en">Drama</span><span lang="ko">무당학원</span></a>
         <a href="#services"><span lang="en">Services</span><span lang="ko">서비스</span></a>
         <a href="#process"><span lang="en">Process</span><span lang="ko">진행 방식</span></a>
         <a href="#work"><span lang="en">Work</span><span lang="ko">작업 사례</span></a>
@@ -674,6 +696,37 @@
         </div>
         <p class="cot-note" lang="en">AI-recreation rough cut · Scenes marked [Source] are based on real records; people and scenes in the video are AI-generated illustrations.</p>
         <p class="cot-note" lang="ko">AI 재연 러프컷 · [사료] 표기 장면은 실제 기록에 근거하며, 영상 속 인물과 장면은 AI로 생성한 연출 이미지입니다.</p>
+      </div>
+    </section>
+
+    <!-- 무당학원: STUDIO78 오리지널 AI 드라마 공식 예고편 (YouTube) -->
+    <section class="cot drama" id="drama" aria-labelledby="drama-title">
+      <div class="wrap">
+        <div class="cot-head reveal">
+          <div>
+            <span class="cot-tag"><span lang="en">STUDIO78 Original · AI Drama</span><span lang="ko">STUDIO78 오리지널 · AI 드라마</span></span>
+            <h2 class="cot-title" id="drama-title"><span lang="en">Mudang Academy</span><span lang="ko">무당학원</span><small><span lang="en">Academies of the Border</span><span lang="ko">경계의 학원들</span></small></h2>
+            <p class="cot-lead" lang="en">A shaman's daughter who refuses to become a shaman, a wolf girl sprinting down the hallway with bread in her mouth, and a vampire who grumbles that the sun is far too diligent. The day the three end up sharing a room, the moon over the academy begins to be erased. Watch the official trailer.</p>
+            <p class="cot-lead" lang="ko">무당은 안 하겠다는 무당 집안 딸, 빵을 문 채 복도를 질주하는 늑대 소녀, 해가 너무 성실하다고 투덜대는 뱀파이어. 셋이 한 방을 쓰게 된 날, 학원 하늘의 달이 지워지기 시작합니다. 공식 예고편을 먼저 만나보세요.</p>
+          </div>
+          <div class="cot-badges">
+            <span lang="en">Official trailer out now<small>1 min 17 s · YouTube</small></span>
+            <span lang="ko">공식 예고편 공개<small>1분 17초 · 유튜브</small></span>
+            <span lang="en">Coming in 2027<small>A STUDIO78 original series</small></span>
+            <span lang="ko">2027 공개 예정<small>STUDIO78 오리지널 시리즈</small></span>
+          </div>
+        </div>
+
+        <div class="cot-player reveal">
+          <iframe class="cot-video" src="https://www.youtube-nocookie.com/embed/KfQdFKfWaXk?rel=0"
+                  title="Mudang Academy official trailer (1 min 17 s)"
+                  data-aria-en="Mudang Academy official trailer (1 min 17 s)" data-aria-ko="무당학원 공식 예고편 (1분 17초)"
+                  loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="drama-more reveal">
+          <a href="https://www.youtube.com/@S_TUDIO78" target="_blank" rel="noopener" class="btn btn-outline-white"><span lang="en">▶ STUDIO78 on YouTube</span><span lang="ko">▶ 스튜디오78 유튜브 채널</span></a>
+        </div>
       </div>
     </section>
 
@@ -984,7 +1037,7 @@
             <a href="mailto:hansungyi@naver.com?subject=%5BStudio78%5D%20Project%20inquiry" class="btn btn-white" id="mailCta"
                data-href-en="mailto:hansungyi@naver.com?subject=%5BStudio78%5D%20Project%20inquiry"
                data-href-ko="mailto:hansungyi@naver.com?subject=%5B%EC%8A%A4%ED%8A%B0%EB%94%9478%5D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%AC%B8%EC%9D%98"><span lang="en">✉️ Email us</span><span lang="ko">✉️ 이메일로 문의하기</span></a>
-            <a href="https://instagram.com/hansunglee2025" target="_blank" rel="noopener" class="btn btn-outline-white">📷 @hansunglee2025</a>
+            <a href="tel:+821063486106" class="btn btn-outline-white">📞 +82 10 6348 6106</a>
           </div>
         </div>
       </div>
@@ -998,7 +1051,7 @@
       <div>
         <a href="mailto:hansungyi@naver.com">hansungyi@naver.com</a>
         &nbsp;·&nbsp;
-        <a href="https://instagram.com/hansunglee2025" target="_blank" rel="noopener">Instagram</a>
+        <a href="tel:+821063486106">+82 10 6348 6106</a>
       </div>
     </div>
   </footer>
